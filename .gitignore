@@ -1,0 +1,17 @@
+# model, dataset and files exported from the model
+*.pth
+*.pt
+hls/data/
+cifar-10*/
+
+# tool output
+hls/prj_*/
+hls/vivado_v*/
+*.log
+*.jou
+*.dcp
+.Xil/
+__pycache__/
+*.pyc
+*.exe
+*.o

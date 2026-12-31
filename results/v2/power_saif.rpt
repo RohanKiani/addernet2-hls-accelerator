@@ -1,0 +1,312 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date             : Sat Dec  5 23:14:18 2026
+| Host             : (removed) running 64-bit major release  (build 9200)
+| Command          : report_power -file impl_power_saif.rpt
+| Design           : addernet
+| Device           : xczu5ev-sfvc784-2LV-e
+| Design State     : routed
+| Grade            : extended
+| Process          : typical
+| Characterization : Production
+----------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+----------------------------------------------------------------------------------------------+
+| Total On-Chip Power (W)  | 1.227                                                                                        |
+| Design Power Budget (W)  | 10.000                                                                                       |
+| Power Budget Margin (W)  | 8.773 (MET)                                                                                  |
+| Dynamic (W)              | 0.898                                                                                        |
+| Device Static (W)        | 0.329                                                                                        |
+| Effective TJA (C/W)      | 2.3                                                                                          |
+| Max Ambient (C)          | 97.2                                                                                         |
+| Junction Temperature (C) | 27.8                                                                                         |
+| Confidence Level         | High                                                                                         |
+| Setting File             | ---                                                                                          |
+| Simulation Activity File | prj_v2d_int6_fbr/sol/sim/verilog_pwr/addernet.saif |
+| Design Nets Matched      | 99%   (110241/111828)                                                                        |
++--------------------------+----------------------------------------------------------------------------------------------+
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.149 |        3 |       --- |             --- |
+| CLB Logic                |     0.299 |    96812 |       --- |             --- |
+|   LUT as Logic           |     0.194 |    39253 |    117120 |           33.52 |
+|   LUT as Distributed RAM |     0.053 |     9536 |     57600 |           16.56 |
+|   LUT as Shift Register  |     0.031 |     2249 |     57600 |            3.90 |
+|   Register               |     0.014 |    32582 |    234240 |           13.91 |
+|   CARRY8                 |     0.008 |     2295 |     14640 |           15.68 |
+|   BUFG                   |    <0.001 |        3 |        32 |            9.38 |
+|   Others                 |     0.000 |      501 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |      423 |    117120 |            0.36 |
+| Signals                  |     0.373 |    72502 |       --- |             --- |
+| Block RAM                |     0.045 |       19 |       144 |           13.19 |
+| DSPs                     |     0.032 |      135 |      1248 |           10.82 |
+| Static Power             |     0.329 |          |           |                 |
+| Total                    |     1.227 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------------+-------------+-----------+-------------+------------+
+| Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------------+-------------+-----------+-------------+------------+
+| Vccint          |       0.720 |     1.315 |       1.241 |      0.074 |
+| Vccint_io       |       0.850 |     0.036 |       0.000 |      0.036 |
+| Vccbram         |       0.850 |     0.006 |       0.005 |      0.001 |
+| Vccaux          |       1.800 |     0.076 |       0.000 |      0.076 |
+| Vccaux_io       |       1.800 |     0.031 |       0.000 |      0.031 |
+| Vcco33          |       3.300 |     0.000 |       0.000 |      0.000 |
+| Vcco25          |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18          |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vcco15          |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135         |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12          |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vcco10          |       1.000 |     0.000 |       0.000 |      0.000 |
+| Vccadc          |       1.800 |     0.008 |       0.000 |      0.008 |
+| VCC_PSINTFP     |       0.850 |     0.000 |       0.000 |      0.000 |
+| VCC_PSINTLP     |       0.850 |     0.005 |       0.000 |      0.005 |
+| VPS_MGTRAVCC    |       0.850 |     0.000 |       0.000 |      0.000 |
+| VCC_PSINTFP_DDR |       0.850 |     0.000 |       0.000 |      0.000 |
+| VCC_PSPLL       |       1.200 |     0.002 |       0.000 |      0.002 |
+| VPS_MGTRAVTT    |       1.800 |     0.000 |       0.000 |      0.000 |
+| VCCO_PSDDR_504  |       1.200 |     0.000 |       0.000 |      0.000 |
+| VCC_PSAUX       |       1.800 |     0.002 |       0.000 |      0.002 |
+| VCC_PSBATT      |       1.200 |     0.000 |       0.000 |      0.000 |
+| VCC_PSDDR_PLL   |       1.800 |     0.000 |       0.000 |      0.000 |
+| VCCO_PSIO0_500  |       3.300 |     0.000 |       0.000 |      0.000 |
+| VCCO_PSIO1_501  |       3.300 |     0.000 |       0.000 |      0.000 |
+| VCCO_PSIO2_502  |       3.300 |     0.000 |       0.000 |      0.000 |
+| VCCO_PSIO3_503  |       3.300 |     0.000 |       0.000 |      0.000 |
+| VCC_PSADC       |       1.800 |     0.002 |       0.000 |      0.002 |
+| VCCINT_VCU      |       0.900 |     0.027 |       0.000 |      0.027 |
+| MGTAVcc         |       0.900 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt         |       1.200 |     0.000 |       0.000 |      0.000 |
+| MGTVccaux       |       1.800 |     0.000 |       0.000 |      0.000 |
++-----------------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+------------------------------------------------+--------+
+| User Input Data             | Confidence | Details                                        | Action |
++-----------------------------+------------+------------------------------------------------+--------+
+| Design implementation state | High       | Design is routed                               |        |
+| Clock nodes activity        | High       | User specified more than 95% of clocks         |        |
+| I/O nodes activity          | High       | User specified more than 95% of inputs         |        |
+| Internal nodes activity     | High       | User specified more than 25% of internal nodes |        |
+| Device models               | High       | Device models are Production                   |        |
+|                             |            |                                                |        |
+| Overall confidence level    | High       |                                                |        |
++-----------------------------+------------+------------------------------------------------+--------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 2.3                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 5.5                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++--------+--------+-----------------+
+| Clock  | Domain | Constraint (ns) |
++--------+--------+-----------------+
+| ap_clk | ap_clk |             5.0 |
++--------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++----------------------------------+-----------+
+| Name                             | Power (W) |
++----------------------------------+-----------+
+| addernet                         |     0.898 |
+|   act_V_0_0_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_0_1_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_0_2_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_0_3_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_0_4_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_0_5_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_0_6_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_0_7_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_1_0_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_1_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_2_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_3_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_4_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_5_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_6_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_1_7_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_2_0_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_2_1_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_2_2_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_2_3_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_2_4_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   act_V_2_5_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_2_6_U                    |     0.002 |
+|     addernet_act_V_0_0_ram_U     |     0.002 |
+|   act_V_2_7_U                    |     0.003 |
+|     addernet_act_V_0_0_ram_U     |     0.003 |
+|   addernet_gmem0_m_axi_U         |     0.004 |
+|     bus_read                     |     0.004 |
+|       buff_rdata                 |     0.002 |
+|   addernet_gmem1_m_axi_U         |     0.019 |
+|     bus_read                     |     0.019 |
+|       buff_rdata                 |     0.015 |
+|       rs_rdata                   |     0.002 |
+|   addernet_gmem2_m_axi_U         |     0.010 |
+|     bus_read                     |     0.006 |
+|       buff_rdata                 |     0.002 |
+|       rs_rdata                   |     0.002 |
+|     bus_write                    |     0.004 |
+|       buff_wdata                 |     0.002 |
+|   grp_adder_layer_fu_510         |     0.588 |
+|     grp_load_words_fu_2449       |     0.009 |
+|   grp_bn_layer_fu_654            |     0.052 |
+|   grp_fc_layer_fu_781            |     0.014 |
+|   grp_load_words_fu_805          |     0.001 |
+|   grp_stem_fu_723                |     0.039 |
+|     addernet_srem_32scud_U2      |     0.002 |
+|       addernet_srem_32scud_div_U |     0.002 |
+|     ibuf_V_U                     |     0.001 |
+|       stem_ibuf_V_ram_U          |     0.001 |
+|   ofb_V_0_U                      |     0.008 |
+|     addernet_ofb_V_0_ram_U       |     0.008 |
+|   ofb_V_1_U                      |     0.008 |
+|     addernet_ofb_V_0_ram_U       |     0.008 |
+|   ofb_V_2_U                      |     0.008 |
+|     addernet_ofb_V_0_ram_U       |     0.008 |
+|   ofb_V_3_U                      |     0.008 |
+|     addernet_ofb_V_0_ram_U       |     0.008 |
+|   wbuf_V_0_0_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_10_U                  |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_11_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_0_12_U                  |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_13_U                  |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_14_U                  |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_15_U                  |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_1_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_2_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_3_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_4_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_5_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_6_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_7_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_0_8_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_0_9_U                   |     0.002 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.002 |
+|   wbuf_V_1_0_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_10_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_11_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_12_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_13_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_14_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_15_U                  |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_1_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_2_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_3_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_4_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_5_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_6_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_7_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_8_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
+|   wbuf_V_1_9_U                   |     0.003 |
+|     addernet_wbuf_V_0_0_ram_U    |     0.003 |
++----------------------------------+-----------+
+
+

@@ -1,0 +1,271 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Mon Nov 23 10:52:41 2026
+| Host         : (removed) running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 2 -file impl_util_hier.rpt
+| Design       : addernet
+| Device       : xczu5evsfvc784-2LV
+| Design State : Fully Placed
+-------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------+------------------------------+------------+------------+---------+------+-------+--------+--------+------+--------------+
+|            Instance           |            Module            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP48 Blocks |
++-------------------------------+------------------------------+------------+------------+---------+------+-------+--------+--------+------+--------------+
+| addernet                      |                        (top) |      18752 |      14604 |    2368 | 1780 | 19622 |     17 |      3 |    0 |           89 |
+|   (addernet)                  |                        (top) |         10 |         10 |       0 |    0 |   178 |      0 |      0 |    0 |            0 |
+|   OPS_0_U                     |               addernet_OPS_0 |          2 |          2 |       0 |    0 |     3 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_0_rom_U      |           addernet_OPS_0_rom |          2 |          2 |       0 |    0 |     3 |      0 |      0 |    0 |            0 |
+|   OPS_10_U                    |              addernet_OPS_10 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_10_rom_U     |          addernet_OPS_10_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   OPS_11_U                    |              addernet_OPS_11 |          5 |          5 |       0 |    0 |    10 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_11_rom_U     |          addernet_OPS_11_rom |          5 |          5 |       0 |    0 |    10 |      0 |      0 |    0 |            0 |
+|   OPS_12_U                    |              addernet_OPS_12 |          4 |          4 |       0 |    0 |     8 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_12_rom_U     |          addernet_OPS_12_rom |          4 |          4 |       0 |    0 |     8 |      0 |      0 |    0 |            0 |
+|   OPS_1_U                     |               addernet_OPS_1 |          0 |          0 |       0 |    0 |     3 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_1_rom_U      |           addernet_OPS_1_rom |          0 |          0 |       0 |    0 |     3 |      0 |      0 |    0 |            0 |
+|   OPS_4_U                     |               addernet_OPS_4 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_4_rom_U      |           addernet_OPS_4_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   OPS_5_U                     |               addernet_OPS_5 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_5_rom_U      |           addernet_OPS_5_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   OPS_7_U                     |               addernet_OPS_7 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_7_rom_U      |           addernet_OPS_7_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   OPS_8_U                     |               addernet_OPS_8 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_8_rom_U      |           addernet_OPS_8_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   OPS_9_U                     |               addernet_OPS_9 |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|     addernet_OPS_9_rom_U      |           addernet_OPS_9_rom |          1 |          1 |       0 |    0 |     2 |      0 |      0 |    0 |            0 |
+|   addernet_ctrl_s_axi_U       |          addernet_ctrl_s_axi |        133 |        133 |       0 |    0 |   181 |      0 |      0 |    0 |            0 |
+|   addernet_gmem0_m_axi_U      |         addernet_gmem0_m_axi |        262 |        245 |       0 |   17 |   455 |      0 |      1 |    0 |            0 |
+|     bus_read                  |    addernet_gmem0_m_axi_read |        262 |        245 |       0 |   17 |   455 |      0 |      1 |    0 |            0 |
+|   addernet_gmem1_m_axi_U      |         addernet_gmem1_m_axi |        395 |        373 |       0 |   22 |   830 |      2 |      0 |    0 |            0 |
+|     bus_read                  |    addernet_gmem1_m_axi_read |        395 |        373 |       0 |   22 |   830 |      2 |      0 |    0 |            0 |
+|   addernet_gmem2_m_axi_U      |         addernet_gmem2_m_axi |        596 |        551 |       0 |   45 |  1039 |      0 |      2 |    0 |            0 |
+|     bus_read                  |    addernet_gmem2_m_axi_read |        300 |        278 |       0 |   22 |   558 |      0 |      1 |    0 |            0 |
+|     bus_write                 |   addernet_gmem2_m_axi_write |        283 |        260 |       0 |   23 |   473 |      0 |      1 |    0 |            0 |
+|     wreq_throttl              | addernet_gmem2_m_axi_throttl |         13 |         13 |       0 |    0 |     8 |      0 |      0 |    0 |            0 |
+|   bank_V_0_U                  |            addernet_bank_V_0 |         15 |         15 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|     addernet_bank_V_0_ram_U   |        addernet_bank_V_0_ram |         15 |         15 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|   bank_V_1_U                  |            addernet_bank_V_1 |          0 |          0 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|     addernet_bank_V_1_ram_U   |    addernet_bank_V_1_ram_321 |          0 |          0 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|   bank_V_2_U                  |          addernet_bank_V_1_0 |         24 |         24 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|     addernet_bank_V_1_ram_U   |        addernet_bank_V_1_ram |         24 |         24 |       0 |    0 |     0 |      3 |      0 |    0 |            0 |
+|   grp_adder_layer_fu_324      |                  adder_layer |      10573 |       7201 |    1792 | 1580 |  9305 |      0 |      0 |    0 |            2 |
+|     (grp_adder_layer_fu_324)  |                  adder_layer |       8372 |       6792 |       0 | 1580 |  7769 |      0 |      0 |    0 |            2 |
+|     addernet_mux_42_3xdS_U64  |     addernet_mux_42_3xdS_275 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U65  |     addernet_mux_42_3xdS_276 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U66  |     addernet_mux_42_3xdS_277 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U67  |     addernet_mux_42_3xdS_278 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U68  |     addernet_mux_42_3xdS_279 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U69  |     addernet_mux_42_3xdS_280 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U70  |     addernet_mux_42_3xdS_281 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U71  |     addernet_mux_42_3xdS_282 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U72  |     addernet_mux_42_3xdS_283 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U73  |     addernet_mux_42_3xdS_284 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U74  |     addernet_mux_42_3xdS_285 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U75  |     addernet_mux_42_3xdS_286 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U76  |     addernet_mux_42_3xdS_287 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U77  |     addernet_mux_42_3xdS_288 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U78  |     addernet_mux_42_3xdS_289 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U79  |     addernet_mux_42_3xdS_290 |         24 |         24 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     wbuf_0_V_U                |         adder_layer_wbuf_g8j |        114 |          2 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_10_V_U               |     adder_layer_wbuf_g8j_291 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_11_V_U               |     adder_layer_wbuf_g8j_292 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_12_V_U               |     adder_layer_wbuf_g8j_293 |        121 |          9 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_13_V_U               |     adder_layer_wbuf_g8j_294 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_14_V_U               |     adder_layer_wbuf_g8j_295 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_15_V_U               |     adder_layer_wbuf_g8j_296 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_1_V_U                |     adder_layer_wbuf_g8j_297 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_2_V_U                |     adder_layer_wbuf_g8j_298 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_3_V_U                |     adder_layer_wbuf_g8j_299 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_4_V_U                |     adder_layer_wbuf_g8j_300 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_5_V_U                |     adder_layer_wbuf_g8j_301 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_6_V_U                |     adder_layer_wbuf_g8j_302 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_7_V_U                |     adder_layer_wbuf_g8j_303 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_8_V_U                |     adder_layer_wbuf_g8j_304 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|     wbuf_9_V_U                |     adder_layer_wbuf_g8j_305 |        113 |          1 |     112 |    0 |    96 |      0 |      0 |    0 |            0 |
+|   grp_bn_layer_fu_364         |                     bn_layer |       2153 |       2153 |       0 |    0 |  3767 |      0 |      0 |    0 |           16 |
+|     (grp_bn_layer_fu_364)     |                     bn_layer |        441 |        441 |       0 |    0 |  3767 |      0 |      0 |    0 |            0 |
+|     addernet_mac_mulaAem_U136 |         addernet_mac_mulaAem |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U137 |     addernet_mac_mulaAem_215 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U138 |     addernet_mac_mulaAem_216 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U139 |     addernet_mac_mulaAem_217 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U140 |     addernet_mac_mulaAem_218 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U141 |     addernet_mac_mulaAem_219 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U142 |     addernet_mac_mulaAem_220 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U143 |     addernet_mac_mulaAem_221 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U144 |     addernet_mac_mulaAem_222 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U145 |     addernet_mac_mulaAem_223 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U146 |     addernet_mac_mulaAem_224 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U147 |     addernet_mac_mulaAem_225 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U148 |     addernet_mac_mulaAem_226 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U149 |     addernet_mac_mulaAem_227 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U150 |     addernet_mac_mulaAem_228 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaAem_U151 |     addernet_mac_mulaAem_229 |         52 |         52 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mux_32_9wdI_U135 |         addernet_mux_32_9wdI |         80 |         80 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U103 |         addernet_mux_42_1zec |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U105 |     addernet_mux_42_1zec_230 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U107 |     addernet_mux_42_1zec_231 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U109 |     addernet_mux_42_1zec_232 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U111 |     addernet_mux_42_1zec_233 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U113 |     addernet_mux_42_1zec_234 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U115 |     addernet_mux_42_1zec_235 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U117 |     addernet_mux_42_1zec_236 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U119 |     addernet_mux_42_1zec_237 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U121 |     addernet_mux_42_1zec_238 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U123 |     addernet_mux_42_1zec_239 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U125 |     addernet_mux_42_1zec_240 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U127 |     addernet_mux_42_1zec_241 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U129 |     addernet_mux_42_1zec_242 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U131 |     addernet_mux_42_1zec_243 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_1zec_U133 |     addernet_mux_42_1zec_244 |         18 |         18 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U104 |         addernet_mux_42_3xdS |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U106 |     addernet_mux_42_3xdS_245 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U108 |     addernet_mux_42_3xdS_246 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U110 |     addernet_mux_42_3xdS_247 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U112 |     addernet_mux_42_3xdS_248 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U114 |     addernet_mux_42_3xdS_249 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U116 |     addernet_mux_42_3xdS_250 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U118 |     addernet_mux_42_3xdS_251 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U120 |     addernet_mux_42_3xdS_252 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U122 |     addernet_mux_42_3xdS_253 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U124 |     addernet_mux_42_3xdS_254 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U126 |     addernet_mux_42_3xdS_255 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U128 |     addernet_mux_42_3xdS_256 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U130 |     addernet_mux_42_3xdS_257 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U132 |     addernet_mux_42_3xdS_258 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     addernet_mux_42_3xdS_U134 |     addernet_mux_42_3xdS_259 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|   grp_fc_layer_fu_385         |                     fc_layer |       1832 |       1437 |     384 |   11 |  1422 |      0 |      0 |    0 |            3 |
+|     (grp_fc_layer_fu_385)     |                     fc_layer |        795 |        784 |       0 |   11 |   910 |      0 |      0 |    0 |            3 |
+|     addernet_mux_1632Bew_U166 |         addernet_mux_1632Bew |        128 |        128 |       0 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     pool_0_U                  |              fc_layer_pool_0 |         64 |         40 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_10_U                 |          fc_layer_pool_0_185 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_11_U                 |          fc_layer_pool_0_186 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_12_U                 |          fc_layer_pool_0_187 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_13_U                 |          fc_layer_pool_0_188 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_14_U                 |          fc_layer_pool_0_189 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_15_U                 |          fc_layer_pool_0_190 |         61 |         37 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_1_U                  |          fc_layer_pool_0_191 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_2_U                  |          fc_layer_pool_0_192 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_3_U                  |          fc_layer_pool_0_193 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_4_U                  |          fc_layer_pool_0_194 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_5_U                  |          fc_layer_pool_0_195 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_6_U                  |          fc_layer_pool_0_196 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_7_U                  |          fc_layer_pool_0_197 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_8_U                  |          fc_layer_pool_0_198 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|     pool_9_U                  |          fc_layer_pool_0_199 |         56 |         32 |      24 |    0 |    32 |      0 |      0 |    0 |            0 |
+|   grp_stem_fu_352             |                         stem |       2758 |       2461 |     192 |  105 |  2409 |      1 |      0 |    0 |           68 |
+|     (grp_stem_fu_352)         |                         stem |        637 |        568 |       0 |   69 |  1765 |      0 |      0 |    0 |           20 |
+|     addernet_mac_muladEe_U10  |         addernet_mac_muladEe |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U11  |       addernet_mac_muladEe_1 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U12  |       addernet_mac_muladEe_2 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U13  |       addernet_mac_muladEe_3 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U14  |       addernet_mac_muladEe_4 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U15  |       addernet_mac_muladEe_5 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U16  |       addernet_mac_muladEe_6 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U17  |       addernet_mac_muladEe_7 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U18  |       addernet_mac_muladEe_8 |          1 |          1 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U3   |       addernet_mac_muladEe_9 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U4   |      addernet_mac_muladEe_10 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U5   |      addernet_mac_muladEe_11 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U6   |      addernet_mac_muladEe_12 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U7   |      addernet_mac_muladEe_13 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U8   |      addernet_mac_muladEe_14 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_muladEe_U9   |      addernet_mac_muladEe_15 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U19  |         addernet_mac_mulaeOg |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U20  |      addernet_mac_mulaeOg_16 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U21  |      addernet_mac_mulaeOg_17 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U22  |      addernet_mac_mulaeOg_18 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U23  |      addernet_mac_mulaeOg_19 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U24  |      addernet_mac_mulaeOg_20 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U25  |      addernet_mac_mulaeOg_21 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U26  |      addernet_mac_mulaeOg_22 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U27  |      addernet_mac_mulaeOg_23 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U28  |      addernet_mac_mulaeOg_24 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U29  |      addernet_mac_mulaeOg_25 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U30  |      addernet_mac_mulaeOg_26 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U31  |      addernet_mac_mulaeOg_27 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U32  |      addernet_mac_mulaeOg_28 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U33  |      addernet_mac_mulaeOg_29 |         42 |         42 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulaeOg_U34  |      addernet_mac_mulaeOg_30 |         43 |         43 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U35  |         addernet_mac_mulafYi |         20 |         20 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U36  |      addernet_mac_mulafYi_31 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U37  |      addernet_mac_mulafYi_32 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U38  |      addernet_mac_mulafYi_33 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U39  |      addernet_mac_mulafYi_34 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U40  |      addernet_mac_mulafYi_35 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U41  |      addernet_mac_mulafYi_36 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U42  |      addernet_mac_mulafYi_37 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U43  |      addernet_mac_mulafYi_38 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U44  |      addernet_mac_mulafYi_39 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U45  |      addernet_mac_mulafYi_40 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U46  |      addernet_mac_mulafYi_41 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U47  |      addernet_mac_mulafYi_42 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U48  |      addernet_mac_mulafYi_43 |         20 |         20 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U49  |      addernet_mac_mulafYi_44 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_mac_mulafYi_U50  |      addernet_mac_mulafYi_45 |         19 |         19 |       0 |    0 |     0 |      0 |      0 |    0 |            1 |
+|     addernet_srem_32scud_U2   |         addernet_srem_32scud |        878 |        847 |       0 |   31 |   626 |      0 |      0 |    0 |            0 |
+|     addernet_urem_5nsbkb_U1   |         addernet_urem_5nsbkb |         60 |         55 |       0 |    5 |    18 |      0 |      0 |    0 |            0 |
+|     ibuf_V_U                  |                  stem_ibuf_V |         13 |         13 |       0 |    0 |     0 |      1 |      0 |    0 |            0 |
+|     w_0_0_V_U                 |                 stem_w_0_0_V |          8 |          4 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_0_1_V_U                 |              stem_w_0_0_V_46 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_0_2_V_U                 |              stem_w_0_0_V_47 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_10_0_V_U                |              stem_w_0_0_V_48 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_10_1_V_U                |              stem_w_0_0_V_49 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_10_2_V_U                |              stem_w_0_0_V_50 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_11_0_V_U                |              stem_w_0_0_V_51 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_11_1_V_U                |              stem_w_0_0_V_52 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_11_2_V_U                |              stem_w_0_0_V_53 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_12_0_V_U                |              stem_w_0_0_V_54 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_12_1_V_U                |              stem_w_0_0_V_55 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_12_2_V_U                |              stem_w_0_0_V_56 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_13_0_V_U                |              stem_w_0_0_V_57 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_13_1_V_U                |              stem_w_0_0_V_58 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_13_2_V_U                |              stem_w_0_0_V_59 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_14_0_V_U                |              stem_w_0_0_V_60 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_14_1_V_U                |              stem_w_0_0_V_61 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_14_2_V_U                |              stem_w_0_0_V_62 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_15_0_V_U                |              stem_w_0_0_V_63 |          8 |          4 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_15_1_V_U                |              stem_w_0_0_V_64 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_15_2_V_U                |              stem_w_0_0_V_65 |          8 |          4 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_1_0_V_U                 |              stem_w_0_0_V_66 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_1_1_V_U                 |              stem_w_0_0_V_67 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_1_2_V_U                 |              stem_w_0_0_V_68 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_2_0_V_U                 |              stem_w_0_0_V_69 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_2_1_V_U                 |              stem_w_0_0_V_70 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_2_2_V_U                 |              stem_w_0_0_V_71 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_3_0_V_U                 |              stem_w_0_0_V_72 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_3_1_V_U                 |              stem_w_0_0_V_73 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_3_2_V_U                 |              stem_w_0_0_V_74 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_4_0_V_U                 |              stem_w_0_0_V_75 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_4_1_V_U                 |              stem_w_0_0_V_76 |          5 |          1 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_4_2_V_U                 |              stem_w_0_0_V_77 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_5_0_V_U                 |              stem_w_0_0_V_78 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_5_1_V_U                 |              stem_w_0_0_V_79 |          5 |          1 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_5_2_V_U                 |              stem_w_0_0_V_80 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_6_0_V_U                 |              stem_w_0_0_V_81 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_6_1_V_U                 |              stem_w_0_0_V_82 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_6_2_V_U                 |              stem_w_0_0_V_83 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_7_0_V_U                 |              stem_w_0_0_V_84 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_7_1_V_U                 |              stem_w_0_0_V_85 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_7_2_V_U                 |              stem_w_0_0_V_86 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_8_0_V_U                 |              stem_w_0_0_V_87 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_8_1_V_U                 |              stem_w_0_0_V_88 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_8_2_V_U                 |              stem_w_0_0_V_89 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_9_0_V_U                 |              stem_w_0_0_V_90 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_9_1_V_U                 |              stem_w_0_0_V_91 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|     w_9_2_V_U                 |              stem_w_0_0_V_92 |          4 |          0 |       4 |    0 |     0 |      0 |      0 |    0 |            0 |
+|   ofb_V_U                     |               addernet_ofb_V |          0 |          0 |       0 |    0 |     0 |      5 |      0 |    0 |            0 |
+|     addernet_ofb_V_ram_U      |           addernet_ofb_V_ram |          0 |          0 |       0 |    0 |     0 |      5 |      0 |    0 |            0 |
++-------------------------------+------------------------------+------------+------------+---------+------+-------+--------+--------+------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
